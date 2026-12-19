@@ -1,5 +1,5 @@
 
-https://share.gemini.google/gJWdhpjZvFeu
+[Gemeni link](https://share.gemini.google/gJWdhpjZvFeu)
 # EasyScanner
 
 An Android document scanner app built with **Kotlin**, **Jetpack Compose (Material 3)**, and **Google ML Kit Document Scanner**. It captures multi-page documents, generates PDFs locally, organizes scans into folders, supports file renaming and moving, and shares individual PDFs or ZIP bundles via `FileProvider`.
